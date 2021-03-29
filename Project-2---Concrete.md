@@ -7,7 +7,8 @@ For this project, the goal we had in mind was pretty clear from the start. We wa
 ## Process & Discoveries
 This project was an interesting one to tackle as we initially had a very different goal in mind. We initially planned on utilizing the vibration and sound sensors, with the ambient light sensor taking a back seat as an optional extra. The vibration would cause the scene to shake, while the sound would determine which environment was active (city or forest). Upon further inspection, we found that the vibration sensor was digital and not analog, making it more difficult to have a variable reading that would come out more smoothly. Because of this, we chose to forgo the vibration sensor and swap it out for the ambient light sensor. Our final scene was much different from our initial. Initially, An image of each environment existed, with the sound determining which image was lit up by a spotlight. The ambient light sensor would then determine the noise activity for each environment (e.g. more light = you can hear a river running or cars honking, less light = you just hear the trees blowing and the footsteps of people). We ended up deciding to tweak the scene, shifting from simple images to small scale dioramas. The sound sensors function stayed the same, shifting between each environment, but the light sensors purpose shifted towards showing either a day or night version of each environment.
 
-![Completed Board](https://cdn.discordapp.com/attachments/819355127998709802/826148183835017256/PXL_20210329_060138099.jpg?width=852&height=639)
+![Completed Board](https://cdn.discordapp.com/attachments/819355127998709802/826148183835017256/PXL_20210329_060138099.jpg?width=600&height=450)
+![Unity Scene](https://cdn.discordapp.com/attachments/819355127998709802/825973468867854386/PXL_20210329_060207660.jpg?width=600&height=450)
 ### [Demonstration Video](https://www.youtube.com/watch?v=AVVhJOgX-TY)
 
 ## Things Learned
