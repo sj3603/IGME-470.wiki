@@ -16,7 +16,7 @@ This project was an interesting one to tackle as we initially had a very differe
 
 ![Completed Board](https://cdn.discordapp.com/attachments/819355127998709802/826148183835017256/PXL_20210329_060138099.jpg?width=600&height=450)
 ![Unity Scene](https://cdn.discordapp.com/attachments/819355127998709802/825973468867854386/PXL_20210329_060207660.jpg?width=600&height=450)
-### [Demonstration Video](https://www.youtube.com/watch?v=AVVhJOgX-TY)
+### [Demonstration Video](https://youtu.be/DwKLiB85kZ0)
 
 ## Things Learned
 This project felt a lot easier to grasp compared to the last, especially in a team. Most of what we needed to know had been taught in depth in class so we knew most of what we needed to do, but we did learn that Arduino Serial out and sensors aren't perfect. Relying on nonstop & constant readings from sensors is difficult, and our code needed to be tweaked on account of a flickering issue with our sound sensor, causing the city and forest to flicker back and forth repeatedly. It was a simple fix, implementing a delay on the unity end of the code when reading in the values from the serial.
