@@ -1,6 +1,11 @@
 # Project 2 - Concrete
 ![Fritzing Diagram](https://cdn.discordapp.com/attachments/819355127998709802/826147736255987752/Project2_bb.png)
 
+## Team Members
+Sijal Jaradat
+[Isaac Mcnutt](https://isaac-mcnutt-imge470-pcomp.blogspot.com/2021/03/project-2-listen.html)
+[Michael Ogunwale](https://rubberduckkie.tumblr.com/post/646969260702416896/listening-project-2)
+
 ## Goal
 For this project, the goal we had in mind was pretty clear from the start. We wanted to use the sensors in a way that created a dynamic experience depending on the environment, to show a kind of juxtaposition between the chaotic and the peaceful. This is where the idea of nature vs urban came from, and what pushed us towards a forest/city comparison.
 
