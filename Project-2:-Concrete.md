@@ -3,7 +3,9 @@
 
 ## Team Members
 Sijal Jaradat
+
 [Isaac Mcnutt](https://isaac-mcnutt-imge470-pcomp.blogspot.com/2021/03/project-2-listen.html)
+
 [Michael Ogunwale](https://rubberduckkie.tumblr.com/post/646969260702416896/listening-project-2)
 
 ## Goal
