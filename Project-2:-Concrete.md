@@ -24,7 +24,7 @@ This project felt a lot easier to grasp compared to the last, especially in a te
 ## Conclusion
 I'm really proud of what me and my team accomplished. Compared to the last project, the tools and equipment available to supplement the project made it feel leagues better in terms of scope and quality from the last. It feels like we were able to craft an immersive and truly dynamic experience that anyone could process and understand, as opposed to my last project requiring you to know Morse Code as a baseline. At the end of the day, I feel as though anyone could experience our project and go, "I get that!", and that makes all the difference.
 
-## Code
+## Arduino Code
 ```c
 // constants won't change. They're used here to set pin numbers:
 const int vibrationSensor = 8;       // the pin number of the vibration sensor (digital) (currently unused)
@@ -55,5 +55,101 @@ void loop() {
   Serial.print(",");
   Serial.println(lightIn);
   delay(500);
+}
+```
+
+## Unity Code
+```cs
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using System.IO.Ports;
+
+public class PoeticDiorama : MonoBehaviour
+{
+    [Header("Game Objects")]
+    public GameObject city;
+    public GameObject cityAmbient;
+    public GameObject cityAmbientDay;
+    public GameObject dayCity;
+    public GameObject nightCity;
+    public GameObject forest;
+    public GameObject forestAmbient;
+    public GameObject forestAmbientDay;
+    public GameObject dayForest;
+    public GameObject nightForest;
+
+    [Header("Serial")]
+    public string portName = "COM3";
+    public int baud = 9600;
+    SerialPort stream;
+
+    [Header("Settings: ")]
+    public int volumeThreshold = 100;
+    public int lightThreshold = 100;
+    public float quiteTime = 1f;
+
+    private float quiteTimer;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        stream = new SerialPort(portName, baud);
+        stream.ReadTimeout = 500;
+        stream.Open();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        string input = stream.ReadLine();
+        Debug.Log(input);
+        string[] values = input.Split(',');
+        Debug.Log(values[0] + "|" + values[1]);
+        int volume = int.Parse(values[0]);
+        int ambientLight = int.Parse(values[1]);
+
+        if (volume >= volumeThreshold)
+        {
+            forest.SetActive(false);
+            city.SetActive(true);
+            forestAmbient.SetActive(false);
+            cityAmbient.SetActive(true);
+
+            quiteTimer = quiteTime;
+        }
+        else
+        {
+            if (quiteTimer <= 0)
+            {
+                forest.SetActive(true);
+                city.SetActive(false);
+                forestAmbient.SetActive(true);
+                cityAmbient.SetActive(false);
+            }
+
+            quiteTimer -= Time.deltaTime;
+        }
+
+        if (ambientLight >= lightThreshold)
+        {
+            dayCity.SetActive(true);
+            dayForest.SetActive(true);
+            cityAmbientDay.SetActive(true);
+            forestAmbientDay.SetActive(true);
+            nightCity.SetActive(false);
+            nightForest.SetActive(false);
+        }
+        else
+        {
+            dayCity.SetActive(false);
+            dayForest.SetActive(false);
+            cityAmbientDay.SetActive(false);
+            forestAmbientDay.SetActive(false);
+            nightCity.SetActive(true);
+            nightForest.SetActive(true);
+
+        }
+    }
 }
 ```
