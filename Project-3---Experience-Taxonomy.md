@@ -3,8 +3,8 @@
 ## Team Members
 Sijal Jaradat
 
-[Isaac Mcnutt](https://isaac-mcnutt-imge470-pcomp.blogspot.com/2021/04/arduino-network-communications.html)
-[Michael Ogunwale](https://isaac-mcnutt-imge470-pcomp.blogspot.com/2021/04/arduino-network-communications.html)
+[Isaac Mcnutt](https://isaac-mcnutt-imge470-pcomp.blogspot.com/2021/05/cassette-player-20-taxonomy.html)
+[Michael Ogunwale](https://google.com)
 
 ## Idea:
 Turn a cassette tape into a music player of sorts. Rotation sensor goes into the cassette holes, one for audio track, one for volume? Some other audio shift? Include a play/pause button as another input
