@@ -4,9 +4,9 @@
 ## Team Members
 Sijal Jaradat
 
-[Isaac Mcnutt](https://isaac-mcnutt-imge470-pcomp.blogspot.com/2021/03/project-2-listen.html)
+[Isaac Mcnutt](https://isaac-mcnutt-imge470-pcomp.blogspot.com/2021/05/galaxy-player.html)
 
-[Michael Ogunwale](https://rubberduckkie.tumblr.com/post/646969260702416896/listening-project-2)
+[Michael Ogunwale](https://rubberduckkie.tumblr.com/post/650832808279965696/galaxy-player)
 
 ## Goal
 The goal of this project was to convert a cassette tape into an audio player controller.
