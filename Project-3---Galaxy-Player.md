@@ -11,6 +11,8 @@ Sijal Jaradat
 ## Goal
 The goal of this project was to convert a cassette tape into an audio player controller.
 
+[Demo Video](https://youtu.be/VH5nH6F7H7k)
+
 ## Summary
 To complete this project we needed to do several different things. First, we needed to identify how we were going to convert the cassette tape into a controller. We concluded that we could use a capacitive sensor along with a play pause button, and the spinny wheels on the cassette tape as the volume controller. We concluded this because when a person picks up a raw cassette tape, they will typically slide their fingers on the stickers and spin the wheels.
 
