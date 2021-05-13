@@ -2,7 +2,7 @@
 What I have is pretty simple expansion on what was done in class. It's a basic button and switch combo, where-in the button determines if the lights are on or off, and the switch is used to choose which color LED the user desires to have on, the blue LED or the red LED. I wanted to have both lights go on originally, with the button deciding their intensity, but I didn't know how to change the power output to the lights so I had to settle for switching between them.
 
 ![Completed Board](https://media.discordapp.net/attachments/819355127998709802/842189637333417984/PXL_20210513_000040940.jpg?width=901&height=676)
-### [Demonstration Video](https://youtu.be/DwKLiB85kZ0)
+### [Demonstration Video](https://youtu.be/G2OnmkBTkoo)
 
 ## Arduino Code
 ```c
